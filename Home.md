@@ -11,7 +11,7 @@ Implement two hit boxes. When you level out which has a horisontal hit box. At a
 Possible to add minor uninterrupting ads at the end of each run. Remember, the game is for the audience not for revenue (although that would be a nice plus).
 
 ##Duration
-Each run on average should last 5-15 seconds for the average user. This is supposed to be a fast passed game. I find them funner.
+Each run on average should last 5-15 seconds for the average user. This is supposed to be a fast paced game. I find them funner.
 
 ##Art
 lol.
