@@ -1,4 +1,4 @@
-## Description
+### Description
 Learn2Fly(L2F) is a simple single-tap arcade game. You are a bird that has taken it's first jump from the nest. Will you fly or will you fall? Well, you'll fall because that's the game. How far can you fall? How many obstacles can you avoid? How many times can you flap?
 
 # Mechanics
